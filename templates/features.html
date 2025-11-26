@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlowMaster - 功能介绍</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .gradient-bg { background: linear-gradient(135deg, #0ea5e9 0%, #3b82f6 100%); }
+        .feature-card { transition: all 0.3s ease; }
+        .feature-card:hover { transform: translateY(-5px); }
+        .icon-demo { 
+            background: linear-gradient(45deg, #f0f9ff, #e0f2fe);
+            border: 2px dashed #0ea5e9;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="gradient-bg text-white py-16">
+        <div class="container mx-auto px-6 text-center">
+            <div class="flex items-center justify-center gap-4 mb-6">
+                <i class="fa-solid fa-bolt text-6xl"></i>
+                <h1 class="text-5xl font-bold">FlowMaster</h1>
+            </div>
+            <p class="text-xl opacity-90 mb-4">智能屏幕自动化工具</p>
+            <p class="text-lg opacity-80">由作业纸AI开发 · 让重复操作变得简单</p>
+            <div class="mt-8">
+                <a href="/" class="bg-white text-blue-600 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors">
+                    <i class="fa-solid fa-rocket mr-2"></i>立即体验
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-6 py-12">
+        
+        <!-- 核心功能 -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">
+                <i class="fa-solid fa-star text-yellow-500 mr-3"></i>核心功能
+            </h2>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- 截图功能 -->
+                <div class="feature-card bg-white rounded-xl shadow-lg p-6">
+                    <div class="icon-demo w-16 h-16 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-camera text-2xl text-blue-600"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">智能截图</h3>
+                    <p class="text-gray-600 mb-4">支持延迟截图，多张截图管理，自动保存到流程配置中</p>
+                    <div class="bg-gray-50 p-3 rounded-lg">
+                        <div class="flex items-center gap-2 text-sm">
+                            <button class="bg-sky-600 text-white px-3 py-1 rounded text-xs">
+                                <i class="fa-solid fa-camera mr-1"></i>立即截图
+                            </button>
+                            <span class="text-gray-500">0-5秒延迟</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 动作工具 -->
+                <div class="feature-card bg-white rounded-xl shadow-lg p-6">
+                    <div class="icon-demo w-16 h-16 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-toolbox text-2xl text-blue-600"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">丰富工具箱</h3>
+                    <p class="text-gray-600 mb-4">8种自动化工具，拖拽即用，覆盖所有常见操作</p>
+                    <div class="grid grid-cols-2 gap-2">
+                        <div class="bg-blue-50 p-2 rounded flex items-center gap-1 text-xs">
+                            <i class="fa-solid fa-arrow-pointer text-blue-600"></i>
+                            <span>点击</span>
+                        </div>
+                        <div class="bg-emerald-50 p-2 rounded flex items-center gap-1 text-xs">
+                            <i class="fa-solid fa-arrow-down text-emerald-600"></i>
+                            <span>滚动</span>
+                        </div>
+                        <div class="bg-pink-50 p-2 rounded flex items-center gap-1 text-xs">
+                            <i class="fa-solid fa-star-half-stroke text-pink-600"></i>
+                            <span>打分</span>
+                        </div>
+                        <div class="bg-purple-50 p-2 rounded flex items-center gap-1 text-xs">
+                            <i class="fa-solid fa-paste text-purple-600"></i>
+                            <span>评语</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 流程管理 -->
+                <div class="feature-card bg-white rounded-xl shadow-lg p-6">
+                    <div class="icon-demo w-16 h-16 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-folder-open text-2xl text-blue-600"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">流程管理</h3>
+                    <p class="text-gray-600 mb-4">保存/加载完整流程，包含截图和所有配置</p>
+                    <div class="bg-gray-50 p-3 rounded-lg">
+                        <div class="flex gap-2">
+                            <button class="bg-white border border-gray-300 px-3 py-1 rounded text-xs">
+                                <i class="fa-regular fa-floppy-disk mr-1"></i>保存
+                            </button>
+                            <button class="bg-white border border-gray-300 px-3 py-1 rounded text-xs">
+                                <i class="fa-solid fa-folder-open mr-1"></i>加载
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 工具详解 -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">
+                <i class="fa-solid fa-wrench text-blue-500 mr-3"></i>工具详解
+            </h2>
+            
+            <div class="space-y-8">
+                <!-- 点击工具 -->
+                <div class="bg-white rounded-xl shadow-lg p-8">
+                    <div class="flex items-start gap-6">
+                        <div class="w-20 h-20 bg-blue-100 rounded-xl flex items-center justify-center">
+                            <i class="fa-solid fa-arrow-pointer text-3xl text-blue-600"></i>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="text-2xl font-semibold mb-3">点击位置</h3>
+                            <p class="text-gray-600 mb-4">精确模拟鼠标点击，支持任意位置点击操作，是最基础的自动化工具</p>
+                            <div class="bg-blue-50 p-4 rounded-lg">
+                                <h4 class="font-semibold mb-2">使用方法：</h4>
+                                <ol class="list-decimal list-inside text-sm space-y-1">
+                                    <li>拖拽点击工具到截图上的目标位置</li>
+                                    <li>系统自动记录坐标位置</li>
+                                    <li>执行时精确点击该位置</li>
+                                </ol>
+                                <h4 class="font-semibold mt-3 mb-2">适用场景：</h4>
+                                <ul class="list-disc list-inside text-sm space-y-1">
+                                    <li>按钮点击、链接跳转</li>
+                                    <li>菜单选择、选项卡切换</li>
+                                    <li>表单提交、确认操作</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 滚动工具 -->
+                <div class="bg-white rounded-xl shadow-lg p-8">
+                    <div class="flex items-start gap-6">
+                        <div class="w-20 h-20 bg-green-100 rounded-xl flex items-center justify-center">
+                            <i class="fa-solid fa-arrow-down text-3xl text-green-600"></i>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="text-2xl font-semibold mb-3">屏幕滚动</h3>
+                            <p class="text-gray-600 mb-4">模拟鼠标滚轮滚动，支持向上向下滚动，可设置滚动距离</p>
+                            <div class="bg-green-50 p-4 rounded-lg">
+                                <h4 class="font-semibold mb-2">配置选项：</h4>
+                                <ul class="list-disc list-inside text-sm space-y-1">
+                                    <li><strong>滚动方向：</strong>向上/向下</li>
+                                    <li><strong>滚动距离：</strong>1-10级可调</li>
+                                    <li><strong>滚动位置：</strong>指定滚动区域</li>
+                                </ul>
+                                <h4 class="font-semibold mt-3 mb-2">适用场景：</h4>
+                                <ul class="list-disc list-inside text-sm space-y-1">
+                                    <li>长页面浏览、内容查看</li>
+                                    <li>列表翻页、数据加载</li>
+                                    <li>文档阅读、图片浏览</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 打分工具 -->
+                <div class="bg-white rounded-xl shadow-lg p-8">
+                    <div class="flex items-start gap-6">
+                        <div class="w-20 h-20 bg-yellow-100 rounded-xl flex items-center justify-center">
+                            <i class="fa-solid fa-star-half-stroke text-3xl text-yellow-600"></i>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="text-2xl font-semibold mb-3">随机打分</h3>
+                            <p class="text-gray-600 mb-4">自动生成随机分数并输入，支持多种分数范围和格式</p>
+                            <div class="bg-yellow-50 p-4 rounded-lg">
+                                <h4 class="font-semibold mb-2">分数类型：</h4>
+                                <div class="grid grid-cols-2 gap-2 mb-3">
+                                    <span class="bg-white px-3 py-1 rounded text-sm">85-100分</span>
+                                    <span class="bg-white px-3 py-1 rounded text-sm">70-84分</span>
+                                    <span class="bg-white px-3 py-1 rounded text-sm">60-69分</span>
+                                    <span class="bg-white px-3 py-1 rounded text-sm">自定义范围</span>
+                                </div>
+                                <h4 class="font-semibold mb-2">适用场景：</h4>
+                                <ul class="list-disc list-inside text-sm space-y-1">
+                                    <li>作业批改、考试评分</li>
+                                    <li>表现评估、绩效打分</li>
+                                    <li>质量检查、满意度调查</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 评语工具 -->
+                <div class="bg-white rounded-xl shadow-lg p-8">
+                    <div class="flex items-start gap-6">
+                        <div class="w-20 h-20 bg-purple-100 rounded-xl flex items-center justify-center">
+                            <i class="fa-solid fa-paste text-3xl text-purple-600"></i>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="text-2xl font-semibold mb-3">随机评语</h3>
+                            <p class="text-gray-600 mb-4">从丰富的评语库中随机选择并粘贴评语，支持多学科专业评语</p>
+                            <div class="bg-purple-50 p-4 rounded-lg">
+                                <h4 class="font-semibold mb-2">支持学科：</h4>
+                                <div class="flex flex-wrap gap-2 mb-3">
+                                    <span class="bg-white px-3 py-1 rounded-full text-sm">通用评语</span>
+                                    <span class="bg-white px-3 py-1 rounded-full text-sm">机器学习</span>
+                                    <span class="bg-white px-3 py-1 rounded-full text-sm">深度学习</span>
+                                    <span class="bg-white px-3 py-1 rounded-full text-sm">Python编程</span>
+                                    <span class="bg-white px-3 py-1 rounded-full text-sm">数据分析</span>
+                                </div>
+                                <h4 class="font-semibold mb-2">评语特点：</h4>
+                                <ul class="list-disc list-inside text-sm space-y-1">
+                                    <li>专业性强，针对性好</li>
+                                    <li>正面鼓励，建设性建议</li>
+                                    <li>长度适中，表达清晰</li>
+                                    <li>支持变量引用和组合</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 选取复制 -->
+                <div class="bg-white rounded-xl shadow-lg p-8">
+                    <div class="flex items-start gap-6">
+                        <div class="w-20 h-20 bg-red-100 rounded-xl flex items-center justify-center">
+                            <i class="fa-solid fa-scissors text-3xl text-red-600"></i>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="text-2xl font-semibold mb-3">选取复制</h3>
+                            <p class="text-gray-600 mb-4">智能选取屏幕区域文本并提取为变量，支持OCR识别和变量引用</p>
+                            <div class="bg-red-50 p-4 rounded-lg">
+                                <h4 class="font-semibold mb-2">功能特点：</h4>
+                                <ul class="list-disc list-inside text-sm space-y-1 mb-3">
+                                    <li>可调节选取区域大小</li>
+                                    <li>支持文本和分数两种模式</li>
+                                    <li>自动OCR文字识别</li>
+                                    <li>变量存储和引用</li>
+                                </ul>
+                                <h4 class="font-semibold mb-2">变量系统：</h4>
+                                <div class="text-sm space-y-2">
+                                    <div class="flex items-center gap-2">
+                                        <span class="bg-white px-2 py-1 rounded font-mono text-xs">变量a</span>
+                                        <span class="text-gray-600">→ 提取的文本内容</span>
+                                    </div>
+                                    <div class="flex items-center gap-2">
+                                        <span class="bg-white px-2 py-1 rounded font-mono text-xs">{变量a}</span>
+                                        <span class="text-gray-600">→ 在其他地方引用</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 输入文本 -->
+                <div class="bg-white rounded-xl shadow-lg p-8">
+                    <div class="flex items-start gap-6">
+                        <div class="w-20 h-20 bg-indigo-100 rounded-xl flex items-center justify-center">
+                            <i class="fa-solid fa-keyboard text-3xl text-indigo-600"></i>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="text-2xl font-semibold mb-3">输入文本</h3>
+                            <p class="text-gray-600 mb-4">模拟键盘输入，支持文本输入、变量引用和特殊字符</p>
+                            <div class="bg-indigo-50 p-4 rounded-lg">
+                                <h4 class="font-semibold mb-2">输入类型：</h4>
+                                <ul class="list-disc list-inside text-sm space-y-1 mb-3">
+                                    <li><strong>固定文本：</strong>预设的文本内容</li>
+                                    <li><strong>变量引用：</strong>使用{变量名}格式</li>
+                                    <li><strong>组合文本：</strong>固定文本+变量组合</li>
+                                    <li><strong>特殊字符：</strong>支持换行、制表符等</li>
+                                </ul>
+                                <h4 class="font-semibold mb-2">适用场景：</h4>
+                                <ul class="list-disc list-inside text-sm space-y-1">
+                                    <li>表单填写、数据录入</li>
+                                    <li>评语输入、备注添加</li>
+                                    <li>搜索查询、命令输入</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 等待工具 -->
+                <div class="bg-white rounded-xl shadow-lg p-8">
+                    <div class="flex items-start gap-6">
+                        <div class="w-20 h-20 bg-orange-100 rounded-xl flex items-center justify-center">
+                            <i class="fa-solid fa-clock text-3xl text-orange-600"></i>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="text-2xl font-semibold mb-3">等待延迟</h3>
+                            <p class="text-gray-600 mb-4">在流程中插入等待时间，确保页面加载或操作完成</p>
+                            <div class="bg-orange-50 p-4 rounded-lg">
+                                <h4 class="font-semibold mb-2">等待设置：</h4>
+                                <ul class="list-disc list-inside text-sm space-y-1 mb-3">
+                                    <li><strong>等待时间：</strong>1-30秒可调</li>
+                                    <li><strong>智能等待：</strong>根据网络状况调整</li>
+                                    <li><strong>可视化：</strong>显示倒计时进度</li>
+                                </ul>
+                                <h4 class="font-semibold mb-2">使用场景：</h4>
+                                <ul class="list-disc list-inside text-sm space-y-1">
+                                    <li>页面加载等待</li>
+                                    <li>网络请求延迟</li>
+                                    <li>动画效果等待</li>
+                                    <li>系统响应缓冲</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 刷新工具 -->
+                <div class="bg-white rounded-xl shadow-lg p-8">
+                    <div class="flex items-start gap-6">
+                        <div class="w-20 h-20 bg-teal-100 rounded-xl flex items-center justify-center">
+                            <i class="fa-solid fa-rotate-right text-3xl text-teal-600"></i>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="text-2xl font-semibold mb-3">刷新页面</h3>
+                            <p class="text-gray-600 mb-4">刷新当前页面，重新加载内容，常用于数据更新和状态重置</p>
+                            <div class="bg-teal-50 p-4 rounded-lg">
+                                <h4 class="font-semibold mb-2">刷新类型：</h4>
+                                <ul class="list-disc list-inside text-sm space-y-1 mb-3">
+                                    <li><strong>普通刷新：</strong>F5刷新，保留缓存</li>
+                                    <li><strong>强制刷新：</strong>Ctrl+F5，清除缓存</li>
+                                    <li><strong>智能刷新：</strong>根据页面状态选择</li>
+                                </ul>
+                                <h4 class="font-semibold mb-2">适用场景：</h4>
+                                <ul class="list-disc list-inside text-sm space-y-1">
+                                    <li>数据更新后刷新显示</li>
+                                    <li>页面异常时重新加载</li>
+                                    <li>清除临时状态</li>
+                                    <li>重置表单内容</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 执行控制 -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">
+                <i class="fa-solid fa-play text-green-500 mr-3"></i>执行控制
+            </h2>
+            
+            <div class="bg-white rounded-xl shadow-lg p-8">
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <h3 class="text-xl font-semibold mb-4">智能延迟执行</h3>
+                        <p class="text-gray-600 mb-4">可设置0-10秒延迟，给用户充足时间切换窗口</p>
+                        <div class="bg-gray-50 p-4 rounded-lg">
+                            <div class="flex items-center gap-3 p-1 bg-gradient-to-r from-gray-50 to-white rounded-xl border border-gray-200">
+                                <div class="flex items-center gap-2 bg-white px-3 py-2 rounded-lg border">
+                                    <i class="fa-solid fa-clock text-sky-500 text-xs"></i>
+                                    <span class="text-xs">延迟</span>
+                                    <input type="number" value="3" class="w-8 text-center text-xs border rounded">
+                                    <span class="text-xs">秒</span>
+                                </div>
+                                <button class="flex-1 py-2 bg-gradient-to-r from-green-500 to-emerald-600 text-white text-sm rounded-lg">
+                                    <i class="fa-solid fa-play mr-1"></i>开始执行
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-xl font-semibold mb-4">循环执行</h3>
+                        <p class="text-gray-600 mb-4">支持1-1000次循环，默认3次，适合批量处理</p>
+                        <div class="bg-gray-50 p-4 rounded-lg">
+                            <div class="flex items-center gap-2">
+                                <span class="text-sm">循环次数</span>
+                                <input type="number" value="3" class="w-16 border rounded px-2 py-1 text-sm text-center">
+                                <span class="text-sm text-gray-500">次</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 特色功能 -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">
+                <i class="fa-solid fa-sparkles text-yellow-500 mr-3"></i>特色功能
+            </h2>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-gradient-to-br from-blue-50 to-sky-50 rounded-xl p-8 border border-blue-200">
+                    <div class="flex items-center gap-3 mb-4">
+                        <i class="fa-solid fa-images text-2xl text-blue-600"></i>
+                        <h3 class="text-xl font-semibold">多截图支持</h3>
+                    </div>
+                    <p class="text-gray-700 mb-4">一个流程可包含多张截图，支持复杂的多页面自动化</p>
+                    <div class="bg-white p-3 rounded-lg">
+                        <div class="flex items-center justify-between text-sm">
+                            <span>截图导航</span>
+                            <div class="flex items-center gap-2">
+                                <button class="w-6 h-6 bg-gray-200 rounded flex items-center justify-center">
+                                    <i class="fa-solid fa-chevron-left text-xs"></i>
+                                </button>
+                                <span class="px-2">1/3</span>
+                                <button class="w-6 h-6 bg-gray-200 rounded flex items-center justify-center">
+                                    <i class="fa-solid fa-chevron-right text-xs"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gradient-to-br from-green-50 to-emerald-50 rounded-xl p-8 border border-green-200">
+                    <div class="flex items-center gap-3 mb-4">
+                        <i class="fa-solid fa-database text-2xl text-green-600"></i>
+                        <h3 class="text-xl font-semibold">数据嵌入</h3>
+                    </div>
+                    <p class="text-gray-700 mb-4">截图以base64格式嵌入JSON，一个文件包含完整流程</p>
+                    <div class="bg-white p-3 rounded-lg font-mono text-xs">
+                        <div class="text-gray-500">flowconfig/我的流程.json</div>
+                        <div class="text-green-600">├── actions[]</div>
+                        <div class="text-blue-600">├── screenshots[]</div>
+                        <div class="text-purple-600">└── loop_count</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 实际案例 -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">
+                <i class="fa-solid fa-graduation-cap text-green-500 mr-3"></i>实际案例：学习通作业批改
+            </h2>
+            
+            <div class="bg-gradient-to-br from-green-50 to-blue-50 rounded-2xl p-8 border border-green-200">
+                <div class="mb-8">
+                    <h3 class="text-2xl font-semibold mb-4 text-green-800">场景描述</h3>
+                    <p class="text-gray-700 text-lg leading-relaxed">
+                        教师需要在学习通平台批改大量学生作业，每份作业需要：打分、写评语、点击提交。
+                        传统手工批改耗时费力，使用FlowMaster可以实现自动化批量处理。
+                    </p>
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- 流程配置 -->
+                    <div class="bg-white rounded-xl p-6 shadow-md">
+                        <h4 class="text-xl font-semibold mb-4 text-blue-800">
+                            <i class="fa-solid fa-cogs mr-2"></i>自动化流程配置
+                        </h4>
+                        <div class="space-y-4">
+                            <div class="flex items-start gap-3">
+                                <div class="w-8 h-8 bg-blue-500 text-white rounded-full flex items-center justify-center text-sm font-bold">1</div>
+                                <div>
+                                    <h5 class="font-semibold text-blue-700">向下滚动</h5>
+                                    <p class="text-sm text-gray-600">滚动到作业内容区域</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="w-8 h-8 bg-green-500 text-white rounded-full flex items-center justify-center text-sm font-bold">2</div>
+                                <div>
+                                    <h5 class="font-semibold text-green-700">点击位置</h5>
+                                    <p class="text-sm text-gray-600">点击分数输入框</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="w-8 h-8 bg-purple-500 text-white rounded-full flex items-center justify-center text-sm font-bold">3</div>
+                                <div>
+                                    <h5 class="font-semibold text-purple-700">随机评语</h5>
+                                    <p class="text-sm text-gray-600">输入专业评语</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="w-8 h-8 bg-red-500 text-white rounded-full flex items-center justify-center text-sm font-bold">4</div>
+                                <div>
+                                    <h5 class="font-semibold text-red-700">选取复制</h5>
+                                    <p class="text-sm text-gray-600">提取学生姓名或学号</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="w-8 h-8 bg-yellow-500 text-white rounded-full flex items-center justify-center text-sm font-bold">5</div>
+                                <div>
+                                    <h5 class="font-semibold text-yellow-700">随机打分</h5>
+                                    <p class="text-sm text-gray-600">13-16分范围内随机打分</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="w-8 h-8 bg-indigo-500 text-white rounded-full flex items-center justify-center text-sm font-bold">6</div>
+                                <div>
+                                    <h5 class="font-semibold text-indigo-700">点击位置</h5>
+                                    <p class="text-sm text-gray-600">点击"提交"按钮</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="w-8 h-8 bg-teal-500 text-white rounded-full flex items-center justify-center text-sm font-bold">7</div>
+                                <div>
+                                    <h5 class="font-semibold text-teal-700">点击位置</h5>
+                                    <p class="text-sm text-gray-600">点击"下一份"按钮</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="w-8 h-8 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-bold">8</div>
+                                <div>
+                                    <h5 class="font-semibold text-orange-700">等待延迟</h5>
+                                    <p class="text-sm text-gray-600">等待1秒页面加载</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- 效果对比 -->
+                    <div class="bg-white rounded-xl p-6 shadow-md">
+                        <h4 class="text-xl font-semibold mb-4 text-green-800">
+                            <i class="fa-solid fa-chart-bar mr-2"></i>效率提升对比
+                        </h4>
+                        <div class="space-y-6">
+                            <div class="bg-red-50 p-4 rounded-lg border border-red-200">
+                                <h5 class="font-semibold text-red-700 mb-2">
+                                    <i class="fa-solid fa-hand mr-2"></i>手工批改
+                                </h5>
+                                <ul class="text-sm text-red-600 space-y-1">
+                                    <li>• 每份作业需要2-3分钟</li>
+                                    <li>• 100份作业需要3-5小时</li>
+                                    <li>• 容易出现疲劳和错误</li>
+                                    <li>• 评语重复性高</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="bg-green-50 p-4 rounded-lg border border-green-200">
+                                <h5 class="font-semibold text-green-700 mb-2">
+                                    <i class="fa-solid fa-robot mr-2"></i>自动化批改
+                                </h5>
+                                <ul class="text-sm text-green-600 space-y-1">
+                                    <li>• 每份作业仅需10-15秒</li>
+                                    <li>• 100份作业仅需20-30分钟</li>
+                                    <li>• 准确性高，无疲劳影响</li>
+                                    <li>• 评语丰富多样化</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="bg-blue-50 p-4 rounded-lg border border-blue-200">
+                                <h5 class="font-semibold text-blue-700 mb-2">
+                                    <i class="fa-solid fa-trophy mr-2"></i>效率提升
+                                </h5>
+                                <div class="text-center">
+                                    <div class="text-3xl font-bold text-blue-600">10x</div>
+                                    <div class="text-sm text-blue-600">效率提升</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 详细步骤说明 -->
+                <div class="mt-8 bg-white rounded-xl p-6 shadow-md">
+                    <h4 class="text-xl font-semibold mb-4 text-gray-800">
+                        <i class="fa-solid fa-list-check mr-2"></i>详细操作步骤
+                    </h4>
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <h5 class="font-semibold text-blue-700 mb-3">准备阶段</h5>
+                            <ol class="list-decimal list-inside text-sm space-y-2 text-gray-700">
+                                <li>打开学习通作业批改页面</li>
+                                <li>使用FlowMaster截取当前页面</li>
+                                <li>从工具箱拖拽所需工具到对应位置</li>
+                                <li>配置各工具的参数（分数范围、评语类型等）</li>
+                                <li>设置循环次数（作业数量）</li>
+                                <li>保存流程配置以备后用</li>
+                            </ol>
+                        </div>
+                        <div>
+                            <h5 class="font-semibold text-green-700 mb-3">执行阶段</h5>
+                            <ol class="list-decimal list-inside text-sm space-y-2 text-gray-700">
+                                <li>点击"开始执行"启动自动化</li>
+                                <li>系统自动滚动到作业内容</li>
+                                <li>自动输入随机分数和评语</li>
+                                <li>自动提取学生信息（可选）</li>
+                                <li>自动点击提交并进入下一份</li>
+                                <li>重复执行直到完成所有作业</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 使用流程 -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">
+                <i class="fa-solid fa-route text-purple-500 mr-3"></i>通用使用流程
+            </h2>
+            
+            <div class="relative">
+                <div class="absolute left-8 top-0 bottom-0 w-0.5 bg-gradient-to-b from-blue-500 to-green-500"></div>
+                
+                <div class="space-y-8">
+                    <div class="flex items-start gap-6">
+                        <div class="w-16 h-16 bg-blue-500 text-white rounded-full flex items-center justify-center font-bold text-xl">1</div>
+                        <div class="flex-1 bg-white rounded-lg p-6 shadow-md">
+                            <h3 class="text-lg font-semibold mb-2">截取屏幕</h3>
+                            <p class="text-gray-600 mb-3">点击"立即截图"或设置延迟截图，捕获目标页面</p>
+                            <div class="bg-blue-50 p-3 rounded-lg text-sm">
+                                <strong>技巧：</strong>使用延迟截图可以给你时间切换到目标窗口，确保截取正确的页面内容
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start gap-6">
+                        <div class="w-16 h-16 bg-green-500 text-white rounded-full flex items-center justify-center font-bold text-xl">2</div>
+                        <div class="flex-1 bg-white rounded-lg p-6 shadow-md">
+                            <h3 class="text-lg font-semibold mb-2">添加动作</h3>
+                            <p class="text-gray-600 mb-3">从工具箱拖拽所需工具到截图上，配置参数</p>
+                            <div class="bg-green-50 p-3 rounded-lg text-sm">
+                                <strong>技巧：</strong>按照实际操作顺序添加动作，可以拖拽调整执行顺序
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start gap-6">
+                        <div class="w-16 h-16 bg-purple-500 text-white rounded-full flex items-center justify-center font-bold text-xl">3</div>
+                        <div class="flex-1 bg-white rounded-lg p-6 shadow-md">
+                            <h3 class="text-lg font-semibold mb-2">设置参数</h3>
+                            <p class="text-gray-600 mb-3">调整循环次数、延迟时间等执行参数</p>
+                            <div class="bg-purple-50 p-3 rounded-lg text-sm">
+                                <strong>技巧：</strong>首次使用建议设置较小的循环次数进行测试，确认无误后再增加
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start gap-6">
+                        <div class="w-16 h-16 bg-orange-500 text-white rounded-full flex items-center justify-center font-bold text-xl">4</div>
+                        <div class="flex-1 bg-white rounded-lg p-6 shadow-md">
+                            <h3 class="text-lg font-semibold mb-2">开始执行</h3>
+                            <p class="text-gray-600 mb-3">点击"开始执行"，系统自动完成所有操作</p>
+                            <div class="bg-orange-50 p-3 rounded-lg text-sm">
+                                <strong>技巧：</strong>执行过程中可随时点击"中断执行"停止，支持设置执行前延迟
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 更多应用场景 -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">
+                <i class="fa-solid fa-lightbulb text-yellow-500 mr-3"></i>更多应用场景
+            </h2>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- 教育场景 -->
+                <div class="bg-white rounded-xl shadow-lg p-6 border-l-4 border-blue-500">
+                    <div class="flex items-center gap-3 mb-4">
+                        <i class="fa-solid fa-graduation-cap text-2xl text-blue-500"></i>
+                        <h3 class="text-xl font-semibold">教育培训</h3>
+                    </div>
+                    <ul class="text-sm text-gray-600 space-y-2">
+                        <li>• 在线作业批改</li>
+                        <li>• 考试成绩录入</li>
+                        <li>• 学生信息管理</li>
+                        <li>• 课程资料上传</li>
+                        <li>• 成绩统计分析</li>
+                    </ul>
+                </div>
+                
+                <!-- 办公场景 -->
+                <div class="bg-white rounded-xl shadow-lg p-6 border-l-4 border-green-500">
+                    <div class="flex items-center gap-3 mb-4">
+                        <i class="fa-solid fa-briefcase text-2xl text-green-500"></i>
+                        <h3 class="text-xl font-semibold">办公自动化</h3>
+                    </div>
+                    <ul class="text-sm text-gray-600 space-y-2">
+                        <li>• 数据录入和整理</li>
+                        <li>• 报表生成和提交</li>
+                        <li>• 邮件批量发送</li>
+                        <li>• 文档格式转换</li>
+                        <li>• 系统数据同步</li>
+                    </ul>
+                </div>
+                
+                <!-- 电商场景 -->
+                <div class="bg-white rounded-xl shadow-lg p-6 border-l-4 border-purple-500">
+                    <div class="flex items-center gap-3 mb-4">
+                        <i class="fa-solid fa-shopping-cart text-2xl text-purple-500"></i>
+                        <h3 class="text-xl font-semibold">电商运营</h3>
+                    </div>
+                    <ul class="text-sm text-gray-600 space-y-2">
+                        <li>• 商品信息更新</li>
+                        <li>• 订单状态处理</li>
+                        <li>• 客户服务回复</li>
+                        <li>• 价格监控调整</li>
+                        <li>• 库存管理更新</li>
+                    </ul>
+                </div>
+                
+                <!-- 测试场景 -->
+                <div class="bg-white rounded-xl shadow-lg p-6 border-l-4 border-red-500">
+                    <div class="flex items-center gap-3 mb-4">
+                        <i class="fa-solid fa-bug text-2xl text-red-500"></i>
+                        <h3 class="text-xl font-semibold">软件测试</h3>
+                    </div>
+                    <ul class="text-sm text-gray-600 space-y-2">
+                        <li>• 功能回归测试</li>
+                        <li>• 界面兼容测试</li>
+                        <li>• 数据输入验证</li>
+                        <li>• 性能压力测试</li>
+                        <li>• 用户体验测试</li>
+                    </ul>
+                </div>
+                
+                <!-- 数据场景 -->
+                <div class="bg-white rounded-xl shadow-lg p-6 border-l-4 border-yellow-500">
+                    <div class="flex items-center gap-3 mb-4">
+                        <i class="fa-solid fa-database text-2xl text-yellow-500"></i>
+                        <h3 class="text-xl font-semibold">数据处理</h3>
+                    </div>
+                    <ul class="text-sm text-gray-600 space-y-2">
+                        <li>• 网页数据采集</li>
+                        <li>• 表格数据整理</li>
+                        <li>• 文件批量处理</li>
+                        <li>• 数据格式转换</li>
+                        <li>• 信息分类归档</li>
+                    </ul>
+                </div>
+                
+                <!-- 社交场景 -->
+                <div class="bg-white rounded-xl shadow-lg p-6 border-l-4 border-pink-500">
+                    <div class="flex items-center gap-3 mb-4">
+                        <i class="fa-solid fa-share-nodes text-2xl text-pink-500"></i>
+                        <h3 class="text-xl font-semibold">社交媒体</h3>
+                    </div>
+                    <ul class="text-sm text-gray-600 space-y-2">
+                        <li>• 内容批量发布</li>
+                        <li>• 粉丝互动管理</li>
+                        <li>• 评论自动回复</li>
+                        <li>• 数据统计收集</li>
+                        <li>• 账号信息更新</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="gradient-bg text-white py-12">
+        <div class="container mx-auto px-6 text-center">
+            <div class="flex items-center justify-center gap-3 mb-4">
+                <i class="fa-solid fa-bolt text-2xl"></i>
+                <h3 class="text-2xl font-bold">FlowMaster</h3>
+            </div>
+            <p class="text-lg opacity-90 mb-2">让重复操作变得简单</p>
+            <p class="opacity-80">由作业纸AI开发 · v2.0</p>
+            <div class="mt-6">
+                <a href="/" class="bg-white text-blue-600 px-6 py-2 rounded-lg font-semibold hover:bg-gray-100 transition-colors">
+                    返回主页
+                </a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
